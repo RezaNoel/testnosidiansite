@@ -1,5 +1,5 @@
-:root{--light:#fbfbfc;--lightgray:#e4e7ec;--gray:#a3abb8;--darkgray:#3d4450;--dark:#1d222b;--secondary:#3b7ddd;--tertiary:#5a95e6;--highlight:rgba(59, 125, 221, 0.1);--textHighlight:#ffe36e88;--font-heading:"Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, sans-serif;--font-code:"JetBrains Mono", ui-monospace, monospace;--font-size:17px;--radius:8px;--width:760px;--site-width:1120px;color-scheme:light}
-:root[data-theme="dark"]{--light:#15171c;--lightgray:#2a2e36;--gray:#5d6573;--darkgray:#cfd5de;--dark:#eef1f5;--secondary:#6aa1ec;--tertiary:#8db8f2;--highlight:rgba(106, 161, 236, 0.12);--textHighlight:#b3a20288;color-scheme:dark}
+:root{--light:#fbf7f0;--lightgray:#e3ddd3;--gray:#b9b2a3;--darkgray:#4b463f;--dark:#2a2723;--secondary:#d4a017;--tertiary:#7d7259;--highlight:rgba(212, 160, 23, 0.1);--textHighlight:#fff23688;--font-heading:"Schibsted Grotesk", system-ui, sans-serif;--font-body:"Source Sans 3", system-ui, sans-serif;--font-code:"IBM Plex Mono", ui-monospace, monospace;--font-size:17px;--radius:8px;--width:760px;--site-width:1120px;color-scheme:light}
+:root[data-theme="dark"]{--light:#1e1c19;--lightgray:#2d2a26;--gray:#4b463f;--darkgray:#d1c9bc;--dark:#eee8dd;--secondary:#f2b326;--tertiary:#a6997d;--highlight:rgba(242, 179, 38, 0.1);--textHighlight:#b3aa0288;color-scheme:dark}
 
 /* NoSidian published site. Colors, fonts and sizes come from the theme
    variables written above this file; everything else lives here. */
